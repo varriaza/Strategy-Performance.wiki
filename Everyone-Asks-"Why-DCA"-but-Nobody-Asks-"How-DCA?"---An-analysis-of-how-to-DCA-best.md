@@ -32,10 +32,11 @@ Right?
 
 
 ## TLDR
-I was happily surprised to find that my hypothesis was dead wrong. For most long term time periods, a few months at least, how often your Dollar-cost Average (DCA) buys go through **does not** significantly impact the returns you get. Feels a little weird, doesn't it? Why should buying every day be equal to buying once every 28 days?
+I was happily surprised to find that my hypothesis was dead wrong. For most long term time periods, a few months at least, how often your Dollar-cost Average (DCA) buys go through **does not** significantly impact the returns you get.  
+  
+Feels a little weird, doesn't it? Why should buying every day be equal to buying once every 28 days?
 
-Don't believe me? This is the data I found.  
-Everything may as well be exactly equal.
+This is the data I found. Everything may as well be exactly equal.
 ![2018-2021_all_dca_final_annual_returns](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20Strategies%20for%202018-2021_price_data.png)
 
 This isn't a cherry picked graph either. I have 4 more nearly identical graphs from 4 different price_periods.
