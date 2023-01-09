@@ -7,7 +7,6 @@
 * Case 2 (gains) - Longer start-end timeline
 * Case 3 (losses)
 * Case 4 - All price periods for DCA 1 day vs DCA 28 days
-* Why the Number of Buys Matters
 * Future ideas
 ---
 ## What is DCA and why should I do it?
@@ -31,15 +30,24 @@ Cryptocurrencies are extremely volatile and DCA helps reduce exposure to volatil
 Surely buying every hour should lead to a vastly different result compared to buying once a month?  
 Right?
 
----
-## TLDR
-My hypothesis was dead wrong. For most long term time periods, a few months at least, how often your Dollar-cost Average (DCA) buys go through **does not** significantly impact the returns you get. Feels a little weird, doesn't it?
-  
-Unlike in my simulations, in the real world final returns are highly dependent on the fees you need to pay when buying.
-If you have to pay a flat fee, like gas, the less buys, the better your returns.  
-If you pay a % fee, like on a CEX, there is no significant difference in returns if you buy more times.  
 
-To see why this happens, and how small the difference is, keep reading!
+## TLDR
+I was happily surprised to find that my hypothesis was dead wrong. For most long term time periods, a few months at least, how often your Dollar-cost Average (DCA) buys go through **does not** significantly impact the returns you get. Feels a little weird, doesn't it? Why should buying every day be equal to buying once every 28 days?
+
+Don't believe me? This is the data I found.  
+Everything may as well be exactly equal.
+![2018-2021_all_dca_final_annual_returns](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20Strategies%20for%202018-2021_price_data.png)
+
+This isn't a cherry picked graph either. I have 4 more nearly identical graphs from 4 different price_periods.
+
+I also tracked how many buys were made over the whole time period. In this case it was as if you DCA-ed from 2018 until late 2021. Not exactly realistic but I think it shows my point.  
+35,064 trades yielded the same results as just 53. Talk about wasted effort.
+![2018-2021_all_dca_number_of_trades_made](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Trades%20Made%20for%20Strategies%20for%202018-2021_price_data.png)
+
+Note:  
+Unlike in my simulations (where only a uniswap fee was taken), in the real world final returns are highly dependent on the fees you need to pay when buying.  
+If you have to pay a flat fee, like gas, the less buys, the better your returns. Why pay gas for 35,064 trades when 53 will perform the same?
+If you pay a % fee, like on a CEX, there is no significant difference in returns if you buy more times.  
 
 ---
 ## A Quick Summary of What I Did
@@ -51,33 +59,31 @@ To see why this happens, and how small the difference is, keep reading!
 * With price_periods in hand, I ran simulations of what DCA-ing for intervals of 1 hour, 1 day, 1 week and 1 month would look like in different price_periods 
 
 ---
+# Specific Examples:
+
 ## Case 1 (gains) - Shortest start-end timeline (All strategies)
 more text
 
----
+
 ## Case 2 (gains) - Longer start-end timeline
 more text
 
----
+
 ## Case 3 (losses)
 more text
 
----
+
 ## Case 4 - All price periods for DCA 1 day vs DCA 28 days
 more text
     * Compare number of buys
         * Show difference for 1 strategy then show DCA 1 vs DCA 28 for all
     * Calculate cost with flat and %
 
----
-## Why the Number of Buys Matters
-more text
 
 ---
 ## Future ideas
 more, more text <br />
-test link to an image:
-![Alt text here](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20Strategies%20for%202018-2021_price_data.png)
+
 
 
 
