@@ -1,7 +1,7 @@
 # Table of Contents
 * TLDR
 * What is DCA and why should I do it?
-* A Summary of What I Did
+* A Quick Summary of What I Did
 * Case 1 (gains) - Shortest start-end timeline (All strategies)
 * Case 2 (gains) - Longer start-end timeline
 * Case 3 (losses)
@@ -10,17 +10,36 @@
 * Future ideas
 ---
 ## TLDR
-For most long term time periods (a few months at least) how often your DCA buys go through does not significantly impact the returns you get.  
-**However**, if you have to pay a flat fee, like gas, the less buys, the better your returns.  
-If you pay a % fee, like on a CEX, there is not a significant difference in returns.  
+For most long term time periods (a few months at least) how often your Dollar-cost Average (DCA) buys go through does not significantly impact the returns you get.  
+**However**, if you have to pay a flat fee, like gas, the less buys, the better your returns. If you pay a % fee, like on a CEX, there is not a significant difference in returns.  
+
 To see why this happens, and how small the difference is, keep reading!
 
 ---
 ## What is DCA and why should I do it?
-text
+Dollar-cost averaging (DCA) is an investing strategy that involves buying $X of shares/cryptocurrencies every hour/day/month for a set amount of time. It also usually involves buying a percent (usually 30%-50%) of your total cash, right away.
+
+For example, if you had $1,000 and you wanted to DCA into ETH, you could do the following. 
+- Immediately buy $500 worth of ETH (50% of you starting amount)
+- Setup reoccurring monthly buys of $100 worth of ETH for 5 months.
+
+A DCA strategy has the following properties:
+1. An initial buy amount
+2. An amount to be bought per time period
+3. The time between DCA buys
+4. The total time you will be buying (or the total number of buys you want to do)
+
+But why do this?
+The answer is to reduce volatility. 
+
+Imagine if right as you bought $1,000 worth of ETH, the price spiked hard, only to crash 10% 1 day later. You'd be starting your investing journey with negative returns already! Welcome to the Bear Market bucko! 
+The above example isn't even that extreme. Cryptocurrencies will often experience periods +30% or -20% in a matter of hours. With this kind of volatility what hope do you have of getting a good entry price? 
+This is why with DCA we separate our by orders into pieces. While one order may get unlucky, if you DCA over a long period of time, statistically you will not have to worry about volatility. 
+
+You can adjust your initial buy in, how much you buy per DCA and for how long you want to buy to reduce or heighten your risk from volatility.
 
 ---
-## What is DCA and why should I do it?
+## A Quick Summary of What I Did
 text
 
 ---
