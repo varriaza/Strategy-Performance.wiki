@@ -1,6 +1,7 @@
 # Table of Contents
-* TLDR
 * What is DCA and why should I do it?
+* My Hypothesis
+* TLDR
 * A Quick Summary of What I Did
 * Case 1 (gains) - Shortest start-end timeline (All strategies)
 * Case 2 (gains) - Longer start-end timeline
@@ -8,13 +9,6 @@
 * Case 4 - All price periods for DCA 1 day vs DCA 28 days
 * Why the Number of Buys Matters
 * Future ideas
----
-## TLDR
-For most long term time periods (a few months at least) how often your Dollar-cost Average (DCA) buys go through does not significantly impact the returns you get.  
-**However**, if you have to pay a flat fee, like gas, the less buys, the better your returns. If you pay a % fee, like on a CEX, there is not a significant difference in returns.  
-
-To see why this happens, and how small the difference is, keep reading!
-
 ---
 ## What is DCA and why should I do it?
 Dollar-cost averaging (DCA) is an investing strategy that involves buying $X of shares/cryptocurrencies every hour/day/month for a set amount of time. It also usually involves buying a percent (usually 30%-50%) of your total cash, right away.
@@ -36,7 +30,24 @@ Imagine if right as you bought $1,000 worth of ETH, the price spiked hard, only 
 The above example isn't even that extreme. Cryptocurrencies will often experience periods +30% or -20% in a matter of hours. With this kind of volatility what hope do you have of getting a good entry price? 
 This is why with DCA we separate our by orders into pieces. While one order may get unlucky, if you DCA over a long period of time, statistically you will not have to worry about volatility. 
 
-You can adjust your initial buy in, how much you buy per DCA and for how long you want to buy to reduce or heighten your risk from volatility.
+You can adjust your initial buy in and for how long you want to buy to reduce or heighten your risk from volatility.
+
+---
+## My Hypothesis
+Cryptocurrencies are extremely volatile and DCA helps reduce exposure to volatility. My thought is that DCA buys that happen more often should lead to lower exposure to temporary pumps. These pumps could impact the price you buy at and give worse returns compared to if you bought earlier or for a lower amount in that pump.  
+  
+Surely buying every hour should lead to a vastly different result compared to buying once a month?  
+Right?
+
+---
+## TLDR
+My hypothesis was dead wrong. For most long term time periods, a few months at least, how often your Dollar-cost Average (DCA) buys go through **does not** significantly impact the returns you get. Feels a little crazy, doesn't it?
+  
+**However**, in the real world, final returns are HIGHLY dependent on the fees you need to pay to buy.
+If you have to pay a flat fee, like gas, the less buys, the better your returns.  
+If you pay a % fee, like on a CEX, there is not a significant difference in returns.  
+
+To see why this happens, and how small the difference is, keep reading!
 
 ---
 ## A Quick Summary of What I Did
