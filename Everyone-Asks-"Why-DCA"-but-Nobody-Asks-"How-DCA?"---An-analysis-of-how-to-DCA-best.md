@@ -47,7 +47,7 @@ I also tracked how many buys were made over the whole time period. In this case 
 
 Note:  
 Unlike in my simulations (where only a uniswap fee was taken), in the real world final returns are highly dependent on the fees you need to pay when buying.  
-If you have to pay a flat fee, like gas, the less buys, the better your returns. Why pay gas for 35,064 trades when 53 will perform the same?
+If you have to pay a flat fee, like gas, the less buys, the better your returns. Why pay gas for 35,064 trades when 53 will perform the same?  
 If you pay a % fee, like on a CEX, there is no significant difference in returns if you buy more times.  
 
 ---
@@ -63,27 +63,29 @@ If you pay a % fee, like on a CEX, there is no significant difference in returns
 # Specific Examples:
 
 ## Case 1 (gains) - Shortest start-end timeline (All strategies)
-more text
+Things to add:
+- Graph of price vs time to show summary of price behavior in this period
+- Graph of the difference in total value between two DCA times
+- Sharpe of Returns and Sortino of Returns as a way to measure how volatile the returns were 
 
 
 ## Case 2 (gains) - Longer start-end timeline
-more text
+Copy case 1
 
 
 ## Case 3 (losses)
-more text
+Copy case 1
 
 
 ## Case 4 - All price periods for DCA 1 day vs DCA 28 days
-more text
-    * Compare number of buys
-        * Show difference for 1 strategy then show DCA 1 vs DCA 28 for all
-    * Calculate cost with flat and %
+- Compare number of buys
+  - Show difference for 1 strategy then show DCA 1 vs DCA 28 for all
+- Calculate cost with flat and %
 
 
 ---
 ## Future ideas
-more, more text <br />
+more text <br />
 
 
 
