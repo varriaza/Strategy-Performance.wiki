@@ -57,7 +57,7 @@ If you pay a % fee, like on a CEX, there is no significant difference in returns
   * For example, the price_period "low to high to low" captures the price going from a low value to a high value and then back to a low value
   * While it is true that, "past performance does not predict future results", I am not looking to max out gains. 
     * Instead I am trying to see, "Did DCA per X amount of time make a difference?
-* With price_periods in hand, I ran simulations of what DCA-ing for intervals of 1 hour, 1 day, 1 week and 1 month would look like in different price_periods 
+* With price_periods in hand, I ran simulations of what DCA-ing for intervals of 1 hour, 1 day, 1 week, 2 weeks and 1 month would look like in different price_periods 
 
 ---
 # Specific Examples:
