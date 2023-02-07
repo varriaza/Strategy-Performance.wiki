@@ -72,18 +72,26 @@ If you pay a % fee, like on a CEX, there is no significant difference in returns
 ---
 # Specific Examples:
 
-## Case 1 (gains) - Shortest start-end timeline (All strategies)
+## Case 1 (gains)  
 Things to add:
 - Graph of price vs time to show summary of price behavior in this period
 - Graph of the difference in total value between two DCA times
-- Sharpe of Returns and Sortino of Returns as a way to measure how volatile the returns were 
+<img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20Strategies%20for%20High-Low-High-2.png" width="1000" />  
 
+Sharpe of Returns and Sortino of Returns as a way to measure how volatile the returns were.  
+Sharpe  
+<img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Sharpe%20of%20Returns%20for%20Strategies%20for%20High-Low-High-2.png" width="1000" />  
+<br />  
+  
+Sortino  
+<img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Sortino%20of%20Returns%20for%20Strategies%20for%20High-Low-High-2.png" width="1000" />  
+<br />  
+  
+Trades made  
+<img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Trades%20Made%20for%20Strategies%20for%20High-Low-High-2.png" width="1000" />  
+<br />  
 
-## Case 2 (gains) - Longer start-end timeline
-Copy case 1
-
-
-## Case 3 (losses)
+## Case 2 (losses)
 Copy case 1
 
 
