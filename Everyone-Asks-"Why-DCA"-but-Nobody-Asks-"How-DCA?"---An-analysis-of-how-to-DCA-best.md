@@ -1,8 +1,8 @@
 # Table of Contents
 * What is DCA and why should I do it?
 * My Hypothesis
-* TLDR
 * A Quick Summary of What I Did
+* Results
 * Case 1 (gains) - Shortest start-end timeline (All strategies)
 * Case 2 (gains) - Longer start-end timeline
 * Case 3 (losses)
@@ -10,18 +10,18 @@
 * Future ideas
 ---
 ## What is DCA and why should I do it?
-Dollar-cost averaging (DCA) is an investing strategy that involves buying $X of shares/cryptocurrencies every day/week/month for a set amount of time. It also usually involves buying a percent (usually 30%-50%) of your total cash, right away.
+Dollar-cost averaging (DCA) is an investing strategy that involves buying $X of shares/cryptocurrencies every day/week/month for a set amount of time. It also usually involves buying a percent (usually 20%-50%) of your total cash, right away.
 
 For example, if you had $1,000 and you wanted to DCA into ETH, you could do the following. 
 - Immediately buy $500 worth of ETH (50% of you starting amount)
 - Setup reoccurring monthly buys of $100 worth of ETH for 5 months.
 
 But why do this?
-The answer is to reduce volatility. 
+The answer is, to reduce volatility. 
 
-Imagine if right as you bought $1,000 worth of ETH, the price spiked hard, only to crash 10% 1 day later. You'd be starting your investing journey with negative returns already! Welcome to the Bear Market bucko! 
+Imagine if right as you bought $1,000 worth of ETH, the price spiked hard, only to crash 20% 1 day later. You'd be starting your investing journey with negative returns already! Welcome to the Bear Market! 
 The above example isn't even that extreme. Cryptocurrencies will often experience periods +30% or -20% in a matter of hours. With this kind of volatility what hope do you have of getting a good entry price? 
-This is why with DCA we separate our by orders into pieces. While one order may get unlucky, if you DCA over a long period of time, you will not have to worry about volatility giving you a bad price. 
+This is why with DCA we separate the buy orders into pieces. While one order may get unlucky, if you DCA over a long period of time, you will not have to worry about volatility giving you a bad price. 
 
 ---
 ## My Hypothesis
@@ -29,26 +29,6 @@ Cryptocurrencies are extremely volatile and DCA helps reduce exposure to volatil
   
 Surely buying every hour should lead to a vastly different result compared to buying once a month?  
 Right?
-
-
-## TLDR
-I was happily surprised to find that my hypothesis was dead wrong. For most long term time periods, a few months at least, how often your Dollar-cost Average (DCA) buys go through **does not** significantly impact the returns you get.  
-  
-Feels a little weird, doesn't it? Why should buying every day be equal to buying once every 28 days?
-
-This is the data I found. Everything may as well be exactly equal.
-![2018-2021_all_dca_final_annual_returns](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20Strategies%20for%202018-2021_price_data.png)
-
-This isn't a cherry picked graph either. I have 4 more nearly identical graphs from 4 different price_periods.
-
-I also tracked how many buys were made over the whole time period. In this case it was as if you DCA-ed from 2018 until late 2021. Not exactly realistic but I think it shows my point.  
-35,064 trades yielded the same results as just 53. Talk about wasted effort.
-![2018-2021_all_dca_number_of_trades_made](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Trades%20Made%20for%20Strategies%20for%202018-2021_price_data.png)
-
-Note:  
-Unlike in my simulations (where only a uniswap fee was taken), in the real world final returns are highly dependent on the fees you need to pay when buying.  
-If you have to pay a flat fee, like gas, the less buys, the better your returns. Why pay gas for 35,064 trades when 53 will perform the same?  
-If you pay a % fee, like on a CEX, there is no significant difference in returns if you buy more times.  
 
 ---
 ## A Quick Summary of What I Did
@@ -58,6 +38,36 @@ If you pay a % fee, like on a CEX, there is no significant difference in returns
   * While it is true that, "past performance does not predict future results", I am not looking to max out gains. 
     * Instead I am trying to see, "Did DCA per X amount of time make a difference?
 * With price_periods in hand, I ran simulations of what DCA-ing for intervals of 1 hour, 1 day, 1 week, 2 weeks and 1 month would look like in different price_periods 
+
+---
+## TLDR
+I was happily surprised to find that my hypothesis was dead wrong. For most long term time periods, a few months at least, how often your Dollar-cost Average (DCA) buys go through **does not** significantly impact the returns you get.  
+  
+Feels a little weird, doesn't it? Why should buying every day be equal to buying once every 28 days?
+
+This is the data I found. Everything may as well be exactly equal. This isn't a cherry picked graph either. There are 4 more nearly identical graphs from 4 different price_periods.
+![2018-2021_all_dca_final_annual_returns](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20Strategies%20for%202018-2021_price_data.png)
+<br />  
+<br />  
+
+In fact, if we show the difference in total returns over time (1 hr buys - 28 day buys), we see that the change is minimal (graph below). For a total of $10,000 invested, at max we have around a $150 difference. This is from a massive price spike, which then evened out in a month. At worst, this is at 1.5% difference. The lazy buys were even the better performer! 
+![Difference_in_DCA_returns_over_time](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Price%20and%20Difference%20in%20Total%20Value%20vs%20Time%20for%20DCA%20every%201.0%20hour%20minus%20DCA%20every%2028%20days%20using%202018-2021_price_data.png)
+<br />  
+<br />    
+
+If we take a look at the total # of ETH bought, over time, the reason for the similarity in end results becomes clear. 
+![sub_section_of_purchased_ETH_over_time](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Amount%20of%20ETH%20Purchased%20vs%20Time%20for%20DCA%20every%201.0%20hour%20and%20DCA%20every%2028%20days%20using%202018-2021_price_data%20(sub%20section).png)  
+In the graph above, we are looking at a zoomed in portion to better illustrate the example. A full chart can be found [here](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Amount%20of%20ETH%20Purchased%20vs%20Time%20for%20DCA%20every%201.0%20hour%20and%20DCA%20every%2028%20days%20using%202018-2021_price_data.png). While your buy prices for the hourly DCA are more consistent, the ETH volatility is not large enough to make this impactful. Even though this is the time of the massive price spike seen in the graph above this one (see ~2021-06)! This price spike is hardly visible in the amount of ETH purchased. 
+<br />  
+<br />  
+
+I also tracked how many buys were made over the whole time period. In this case it was as if you DCA-ed from 2018 until late 2021. 35,064 trades yielded the same returns as just 53 (remember the graphs above). Talk about wasted effort!
+![2018-2021_all_dca_number_of_trades_made](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Trades%20Made%20for%20Strategies%20for%202018-2021_price_data.png)
+
+Note:  
+Unlike in my simulations (where only a uniswap fee was taken), in the real world final returns are highly dependent on the fees you pay when buying.  
+If you have to pay a flat fee, like gas, the less buys, the better your returns. Why pay gas for 35,064 trades when 53 will perform the same?  
+If you pay a % fee, like on a CEX, there is no significant difference in returns if you buy more times.  
 
 ---
 # Specific Examples:
