@@ -76,6 +76,8 @@ If you pay a % fee, like on a CEX, there is no significant difference in returns
 Things to add:
 - Graph of price vs time to show summary of price behavior in this period
 - Graph of the difference in total value between two DCA times
+<img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Price%20and%20Difference%20in%20Total%20Value%20vs%20Time%20for%20DCA%20every%201.0%20hour%20minus%20DCA%20every%2028%20days%20using%20High-Low-High-2.png" width="1000" />  
+
 <img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20Strategies%20for%20High-Low-High-2.png" width="1000" />  
 
 Sharpe of Returns and Sortino of Returns as a way to measure how volatile the returns were.  
