@@ -36,14 +36,14 @@ Right?
 * To get examples of real price movements I created snippets of this historical price data called "price_periods". These price_periods are meant to be snippets of high level market activity.
   * For example, the price_period "low to high to low" captures the price going from a low value to a high value and then back to a low value
   * While it is true that, "past performance does not predict future results", I am not looking to max out gains. 
-    * Instead I am trying to see, "Did DCA per X amount of time make a difference?
+    * Instead I am trying to see, "Did DCA per X amount of time vs per Y amount of time result in a different amount of profit?"
 * With price_periods in hand, I ran simulations of what DCA-ing for intervals of 1 hour, 1 day, 1 week, 2 weeks and 1 month would look like in different price_periods 
 
 ---
 ## TLDR
-I was happily surprised to find that my hypothesis was dead wrong. For most long term time periods, a few months at least, how often your Dollar-cost Average (DCA) buys go through **does not** significantly impact the returns you get.  
+I was happily surprised to find that my hypothesis was dead wrong. For most long term time periods, a few months at least, how often your Dollar-cost Average (DCA) buys go through ***does not*** significantly impact the returns you get.  
   
-Feels a little weird, doesn't it? Why should buying every day be equal to buying once every 28 days?
+Feels a little weird, doesn't it? Why should buying every hour be equal to buying once every 28 days?
 
 This is the data I found. Everything may as well be exactly equal. This isn't a cherry picked graph either. There are 4 more nearly identical graphs from 4 different price_periods.
 ![2018-2021_all_dca_final_annual_returns](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20Strategies%20for%202018-2021_price_data.png)
@@ -71,11 +71,16 @@ If you pay a % fee, like on a CEX, there is no significant difference in returns
 
 ---
 # Specific Examples:
+General cases are ok, but sometimes it helps to compare DCA strategies under different market conditions. 
+I will specifically compare scenarios for:
+- Price starting from a high point, going to a low point and then going higher than it first started
+  - 05/2021 to 01/2022
+- Prices starting from a low point going high and then going low again (?)
+  -  TODO - Figure out which time period to use here
+These time periods are meant to symbolize a general trend of how DCA is the market going up/down
 
 ## Case 1 (gains)  
-Things to add:
-- Graph of price vs time to show summary of price behavior in this period
-- Graph of the difference in total value between two DCA times
+First, lets l
 <img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Price%20and%20Difference%20in%20Total%20Value%20vs%20Time%20for%20DCA%20every%201.0%20hour%20minus%20DCA%20every%2028%20days%20using%20High-Low-High-2.png" width="1000" />  
 
 <img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20Strategies%20for%20High-Low-High-2.png" width="1000" />  
