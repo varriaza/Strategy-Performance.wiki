@@ -88,9 +88,15 @@ However, there is some variance here.
 
 If you DCAed every 2 weeks, in this time period, you would have hit some bad timing and made slightly less than most other strategies.
 
+
 <img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20Strategies%20for%20High-Low-High-2.png" width="1000" />  
 
+This "bad timing buy" is the risk you take with less buys. Sometimes you will buy at higher prices than average. However, it can also work in the opposite way, where you buy in at slightly lower prices and end up with more ETH. How risky you want to be with this depends on how long your buying horizon is (days, months or years?). If you will be buying for years, buying once every 1-3 months is probably fine. If your horizon is 3 months, buying once a month is risky. 
+
+In fact, we can model that risk by looking at the volatility of the different DCA strategies. Enter the Sharpe and Sortino ratios. Sharpe represents the volatility of the positive and negative returns while Sortino represents the volatility of only the negative returns. Investors generally like high positive volatility, as that means "number go up", so it can be useful to ignore it when looking at negatives for strategies. But I wanted to include both for science. 
+
 Sharpe of Returns and Sortino of Returns as a way to measure how volatile the returns were.  
+Note: These ratios can only be used to compare against strategies within the same time period. You cannot take the numbers from one graph and compare to another! 
 Sharpe  
 <img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Sharpe%20of%20Returns%20for%20Strategies%20for%20High-Low-High-2.png" width="1000" />  
 <br />  
