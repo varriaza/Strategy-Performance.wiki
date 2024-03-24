@@ -80,8 +80,13 @@ I will specifically compare scenarios for:
 These time periods are meant to symbolize a general trend of how DCA is the market going up/down
 
 ## Case 1 (gains)  
-First, lets l
-<img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Price%20and%20Difference%20in%20Total%20Value%20vs%20Time%20for%20DCA%20every%201.0%20hour%20minus%20DCA%20every%2028%20days%20using%20High-Low-High-2.png" width="1000" />  
+First, here is the graph of price over time with the difference in value between the two strategies. The more negative the red line is, the more you would have earned from DCAing once a month vs once an hour.
+<img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Price%20and%20Difference%20in%20Total%20Value%20vs%20Time%20for%20DCA%20every%201.0%20hour%20mtheinus%20DCA%20every%2028%20days%20using%20High-Low-High-2.png" width="1000" />  
+
+As you can see, the data supports the conclusion that it is not better to DCA more often. You again, got more ETH by being lazy about your DCA buys.
+However, there is some variance here.
+
+If you DCAed every 2 weeks, in this time period, you would have hit some bad timing and made slightly less than most other strategies.
 
 <img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20Strategies%20for%20High-Low-High-2.png" width="1000" />  
 
