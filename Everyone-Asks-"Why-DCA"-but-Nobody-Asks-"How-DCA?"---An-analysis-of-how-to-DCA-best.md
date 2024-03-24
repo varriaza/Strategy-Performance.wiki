@@ -81,7 +81,7 @@ These time periods are meant to symbolize a general trend of how DCA is the mark
 
 ## Case 1 (gains)  
 First, here is the graph of price over time with the difference in value between the two strategies. The more negative the red line is, the more you would have earned from DCAing once a month vs once an hour.
-<img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Price%20and%20Difference%20in%20Total%20Value%20vs%20Time%20for%20DCA%20every%201.0%20hour%20mtheinus%20DCA%20every%2028%20days%20using%20High-Low-High-2.png" width="1000" />  
+<img src="https://github.com/varriaza/Strategy-Performance/blob/2523479da1f3e1cbb8b2963a06094e2c11617e6e/results/graphs/Price%20and%20Difference%20in%20Total%20Value%20vs%20Time%20for%20DCA%20every%201.0%20hour%20minus%20DCA%20every%2028%20days%20using%20High-Low-High-2.png" width="1000" />  
 <br />  
 <br />  
 
