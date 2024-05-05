@@ -27,8 +27,8 @@ This is why with DCA we separate the buy orders into pieces. While one order may
 ## My Hypothesis
 Cryptocurrencies are extremely volatile and DCA helps reduce exposure to volatility. My thought is that DCA buys that happen more often should lead to lower exposure to temporary pumps. These pumps could impact the price you buy at and give worse returns compared to if you bought earlier or for a lower amount in that pump.  
   
-Surely buying every hour should lead to a vastly different result compared to buying once a month?  
-Right?
+_**Surely buying every hour should lead to a vastly different result compared to buying once a month?  **_
+_**Right?**_
 
 ---
 ## A Quick Summary of What I Did
@@ -100,7 +100,7 @@ This "bad timing buy" is the risk you take with less buys. Sometimes you will bu
 In fact, we can model that risk by looking at the volatility of the different DCA strategies. Enter the Sharpe and Sortino ratios. Sharpe represents the volatility of the positive and negative returns while Sortino represents the volatility of only the negative returns. Investors generally like high positive volatility, as that means "number go up", so it can be useful to ignore it when looking at negatives for strategies. But I wanted to include both for science. 
 
 Sharpe of Returns and Sortino of Returns as a way to measure how volatile the returns were.  
-Note: These ratios can only be used to compare against strategies within the same time period. You cannot take the numbers from one graph and compare to another! 
+Note: These ratios can only be used to compare against strategies **within the same time period**. You cannot take the numbers from one graph and compare to another! 
 Sharpe  
 <img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Sharpe%20of%20Returns%20for%20Strategies%20for%20High-Low-High-2.png" width="1000" />  
 <br />  
@@ -114,18 +114,24 @@ Trades made
 <br />  
 
 ## Case 2 (losses)
-Copy case 1
+I also analyzed the performance of DCA strategies during a market cycle that starts from a low point, rises to a high point, and then falls back to a low point. Similar to Case 1, the graphs below illustrate the price over time and the difference in value between the two strategies.
+
+<br />  
+<img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Price%20and%20Difference%20in%20Total%20Value%20vs%20Time%20for%20DCA%20every%201.0%20hour%20minus%20DCA%20every%2028%20days%20using%20Low-High-Low-1.png" width="1000" />  
+<br />  
+
+While there is some variation of returns, the frequency of DCA does not significantly impact the outcome. At some points you have more and at others you have less. This happens in a bull market or a bear market. What we then should ask "is how volatile are 1 hour buys compared to 28 day buys"? Remember, volatility is a way to measure risk, and less risk for equal returns is good!  
+
+<br />  
+<img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Sortino%20of%20Returns%20for%20Strategies%20for%20Low-High-Low-1.png" width="1000" />  
+<br />  
+
+As we can see, there are some minor differences in Sortino values, but ultimately, they are almost completely the same.  
+What we can conclude from this, is that a shorter buy period does not give better, or even less volatile returns!
 
 
-## Case 4 - All price periods for DCA 1 day vs DCA 28 days
-- Compare number of buys
-  - Show difference for 1 strategy then show DCA 1 vs DCA 28 for all
-- Calculate cost with flat and %
-
-
----
-## Future ideas
-more text <br />
+## Full picture of all time periods
+TODO
 
 
 
