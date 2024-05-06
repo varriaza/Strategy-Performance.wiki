@@ -3,11 +3,11 @@
 * My Hypothesis
 * A Quick Summary of What I Did
 * TLDR
-* Dive Into The Data
+  * Dive Into The Data
 * Specific Examples
-* Case 1 (gains)
-* Case 2 (losses)
-* Case 3 (Everything) 
+  * Case 1 (Gains)
+  * Case 2 (Losses)
+  * Case 3 (Everything) 
 * Conclusion
 ---
 # What is DCA and why should I do it?
@@ -82,7 +82,7 @@ I will specifically compare scenarios for:
   -  TODO - Figure out which time period to use here
 These time periods are meant to symbolize a general trend of how DCA is the market going up/down
 
-## Case 1 (gains)  
+## Case 1 (Gains)  
 First, here is the graph of price over time with the difference in value between the two strategies. The more negative the red line is, the more you would have earned from DCAing once a month vs once an hour.
 <img src="https://github.com/varriaza/Strategy-Performance/blob/2523479da1f3e1cbb8b2963a06094e2c11617e6e/results/graphs/Price%20and%20Difference%20in%20Total%20Value%20vs%20Time%20for%20DCA%20every%201.0%20hour%20minus%20DCA%20every%2028%20days%20using%20High-Low-High-2.png" width="1000" />  
 <br />  
@@ -116,7 +116,7 @@ Trades made
 <img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Trades%20Made%20for%20Strategies%20for%20High-Low-High-2.png" width="1000" />  
 <br />  
 
-## Case 2 (losses)
+## Case 2 (Losses)
 I also analyzed the performance of DCA strategies during a market cycle that starts from a low point, rises to a high point, and then falls back to a low point. Similar to Case 1, the graphs below illustrate the price over time and the difference in value between the two strategies.
 
 <br />  
