@@ -2,12 +2,13 @@
 * What is DCA and why should I do it?
 * My Hypothesis
 * A Quick Summary of What I Did
-* Results
-* Case 1 (gains) - Shortest start-end timeline (All strategies)
-* Case 2 (gains) - Longer start-end timeline
-* Case 3 (losses)
-* Case 4 - All price periods for DCA 1 day vs DCA 28 days
-* Future ideas
+* TLDR
+* Dive Into The Data
+* Specific Examples
+* Case 1 (gains)
+* Case 2 (losses)
+* Case 3 (Everything) 
+* Conclusion
 ---
 ## What is DCA and why should I do it?
 Dollar-cost averaging (DCA) is an investing strategy that involves buying $X of shares/cryptocurrencies every day/week/month for a set amount of time. It also usually involves buying a percent (usually 20%-50%) of your total cash, right away.
@@ -43,8 +44,10 @@ _**Right?**_
 ## TLDR
 I was happily surprised to find that my hypothesis was dead wrong. For most long term time periods, a few months at least, how often your Dollar-cost Average (DCA) buys go through ***does not*** significantly impact the returns you get.  
   
-Feels a little weird, doesn't it? Why should buying every hour be equal to buying once every 28 days?
+Feels a little weird, doesn't it? Why should buying every hour be equal to buying once every 28 days?  
+Especially when one is SO MUCH more work!  
 
+## Dive Into The Data
 This is the data I found. Everything may as well be exactly equal. This isn't a cherry picked graph either. There are 4 more nearly identical graphs from 4 different price_periods.
 ![2018-2021_all_dca_final_annual_returns](https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20Strategies%20for%202018-2021_price_data.png)
 <br />  
@@ -130,9 +133,26 @@ As we can see, there are some minor differences in Sortino values, but ultimatel
 What we can conclude from this, is that a shorter buy period does not give better, or even less volatile returns!
 
 
-## Full picture of all time periods
-TODO
+## Case 3 (Everything)
+The time between DCAs not making an impact was a common result over every test I created. So I made the following table of everything put together. 
+<br />  
+<img src="https://github.com/varriaza/Strategy-Performance/blob/main/results/graphs/Final%20Annual%20%25%20Return%20for%20all%20DCA%20strategies%20and%20all%20price_periods.png" width="1000" />  
+<br />  
+
+As you can see, for the same price period, it was too close to call any DCA strategy significantly better/worse. 
 
 
+# Conclusion
+Our analysis of different Dollar Cost Averaging (DCA) strategies revealed that the frequency of buys does not significantly impact the overall returns.   
+This held true across different market cycles, whether it was a bull market or a bear market.   
 
+We also examined the volatility of returns using Sharpe and Sortino ratios. These measures of risk-adjusted returns showed minor differences across strategies, but none were significant enough to declare a clear winner.  
 
+It's important to note that these findings are based on historical data and market conditions.  
+On AVERAGE, no strategy is better but I am sure it is possible to find lucky (or unlucky) scenarios where you don't buy that often. 
+If you want to minimize the impact of these events, buy more often.  
+
+In essence, whether you choose to buy every hour or every 28 days, the outcome is likely to be similar. 
+This suggests that investors can choose a DCA strategy based on their personal preferences **and ability to follow through with**.  
+
+After all, buying once a month is far easier than once a day.  
