@@ -10,7 +10,7 @@
 * Case 3 (Everything) 
 * Conclusion
 ---
-## What is DCA and why should I do it?
+# What is DCA and why should I do it?
 Dollar-cost averaging (DCA) is an investing strategy that involves buying $X of shares/cryptocurrencies every day/week/month for a set amount of time. It also usually involves buying a percent (usually 20%-50%) of your total cash, right away.
 
 For example, if you had $1,000 and you wanted to DCA into ETH, you could do the following. 
@@ -25,14 +25,14 @@ The above example isn't even that extreme. Cryptocurrencies will often experienc
 This is why with DCA we separate the buy orders into pieces. While one order may get unlucky, if you DCA over a long period of time, you will not have to worry about volatility giving you a bad price. 
 
 ---
-## My Hypothesis
+# My Hypothesis
 Cryptocurrencies are extremely volatile and DCA helps reduce exposure to volatility. My thought is that DCA buys that happen more often should lead to lower exposure to temporary pumps. These pumps could impact the price you buy at and give worse returns compared to if you bought earlier or for a lower amount in that pump.  
   
 _**Surely buying every hour should lead to a vastly different result compared to buying once a month?  **_
 _**Right?**_
 
 ---
-## A Quick Summary of What I Did
+# A Quick Summary of What I Did
 * I first combined historical USD/ETH price data from a Kaggle dataset, CoinBase and Binance
 * To get examples of real price movements I created snippets of this historical price data called "price_periods". These price_periods are meant to be snippets of high level market activity.
   * For example, the price_period "low to high to low" captures the price going from a low value to a high value and then back to a low value
@@ -41,7 +41,7 @@ _**Right?**_
 * With price_periods in hand, I ran simulations of what DCA-ing for intervals of 1 hour, 1 day, 1 week, 2 weeks and 1 month would look like in different price_periods 
 
 ---
-## TLDR
+# TLDR
 I was happily surprised to find that my hypothesis was dead wrong. For most long term time periods, a few months at least, how often your Dollar-cost Average (DCA) buys go through ***does not*** significantly impact the returns you get.  
   
 Feels a little weird, doesn't it? Why should buying every hour be equal to buying once every 28 days?  
